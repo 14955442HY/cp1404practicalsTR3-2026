@@ -13,6 +13,7 @@ def main():
         print(" ".join(f"{number:2}" for number in quick_pick))
 
 
+
 def generate_quick_pick():
     """Return a sorted list of unique random numbers."""
     quick_pick = []
