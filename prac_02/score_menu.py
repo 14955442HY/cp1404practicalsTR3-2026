@@ -22,21 +22,17 @@ def main():
             print_stars(score)
         else:
             print("Invalid option")
-
         print(MENU)
         choice = input(">>> ").upper()
-
     print("Farewell.")
 
 
 def get_valid_score():
     """Get and return a score between 0 and 100 inclusive."""
     score = float(input("Score: "))
-
     while score < 0 or score > 100:
         print("Invalid score")
         score = float(input("Score: "))
-
     return score
 
 
